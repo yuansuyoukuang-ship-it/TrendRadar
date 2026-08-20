@@ -141,6 +141,90 @@ rss:
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
 
+    - id: "huxiu"
+      name: "虎嗅"
+      url: "https://rsshub.rssforever.com/huxiu/article"
+      
+    - id: "wallstreetcn"
+      name: "华尔街见闻"
+      url: "https://rsshub.rssforever.com/wallstreetcn/news"
+      
+    - id: "guancha"
+      name: "观察者网"
+      url: "https://rsshub.rssforever.com/guancha"
+      
+    - id: "chinanews_finance"
+      name: "中国新闻网财经"
+      url: "https://www.chinanews.com.cn/rss/finance.xml"
+      
+    - id: "leiphone"
+      name: "雷锋网"
+      url: "http://www.leiphone.com/feed/"
+      
+    - id: "geekpark"
+      name: "极客公园"
+      url: "http://www.geekpark.net/rss"
+      
+    - id: "xueqiu"
+      name: "雪球热门话题"
+      url: "https://xueqiu.com/hots/topic/rss"
+
+    - id: "tmtpost"
+      name: "钛媒体"
+      url: "https://www.tmtpost.com/feed" 
+
+    - id: "reuters_business"
+      name: "路透社商业新闻"
+      url: "https://feeds.reuters.com/reuters/businessNews"
+      
+    - id: "cnbc_headlines"
+      name: "CNBC 头条"
+      url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+      
+    - id: "ft_home"
+      name: "金融时报 (FT)"
+      url: "https://www.ft.com/rss/home"
+      
+    - id: "bloomberg_markets"
+      name: "彭博市场"
+      url: "https://feeds.bloomberg.com/markets/news.rss"
+      
+    - id: "bloomberg_wealth"
+      name: "彭博财富"
+      url: "https://feeds.bloomberg.com/wealth/news.rss"
+
+    - id: "techcrunch"
+      name: "TechCrunch"
+      url: "https://techcrunch.com/feed/"
+      
+    - id: "theverge"
+      name: "The Verge"
+      url: "https://www.theverge.com/rss/index.xml"
+      
+    - id: "wired"
+      name: "Wired"
+      url: "https://www.wired.com/feed/rss"
+      
+    - id: "bloomberg_tech"
+      name: "彭博科技"
+      url: "https://feeds.bloomberg.com/technology/news.rss"
+
+    - id: "openai_blog"
+      name: "OpenAI 博客"
+      url: "https://openai.com/news/rss.xml"
+      
+    - id: "deepmind_blog"
+      name: "Google DeepMind"
+      url: "https://deepmind.google/blog/rss.xml"
+      
+    - id: "google_ai_blog"
+      name: "Google AI 博客"
+      url: "https://blog.google/technology/ai/rss/"
+      
+    - id: "huggingface_blog"
+      name: "Hugging Face 博客"
+      url: "https://huggingface.co/blog/feed.xml"
+
     # 自定义源示例
     # - id: "custom-feed"
     #   name: "自定义源"
